@@ -5,3 +5,5 @@
 - [x] 页面文档头部信息title,keywords description支持默认从initProps中读取 by `v0.1.0`
 - [x] 支持基于ES Module模块的tree shaking，在使用andt loash时可优化删除无用代码 `v0.1.0`
 - [x] 默认开启`core-js`低版本浏览器兼容  polyfill会注入到客户端bundle中 
+
+- react-router-dom公共包提取失败修复
